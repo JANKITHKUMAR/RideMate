@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+.env
+
+# production
+build/
+dist/
+
+# misc
+.DS_Store
+*.log
+
+# editor folders
+.vscode/
+.idea/ 
+
+
+server/package-lock.json
+client/package-lock.json
+
+
+client/package-lock.json
