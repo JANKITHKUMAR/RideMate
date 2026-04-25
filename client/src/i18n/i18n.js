@@ -29,7 +29,7 @@ const resources = {
       faq: "FAQ",
       termsAndConditions: "Terms & Conditions",
       followUs: "Follow Us",
-      allRightsReserved: "© 2025 Carpool App. All rights reserved.",
+      allRightsReserved: "© 2025 RideMate App. All rights reserved.",
 
       // Auth
       login: "Login",
@@ -548,7 +548,7 @@ const resources = {
       becomeDriver: "Become a Driver",
       newReview: "New Review",
       completedRide: "Completed Ride",
-      carpool: "Carpool",
+      carpool: "RideMate",
 
       // Layout
       footer: {
@@ -560,7 +560,7 @@ const resources = {
       contactUs: "Contact Us",
       faq: "FAQ",
       followUs: "Follow Us",
-      allRightsReserved: "© 2025 Carpool App. All rights reserved.",
+      allRightsReserved: "© 2025 RideMate App. All rights reserved.",
 
       // Profile
       profile: "Profile",
@@ -747,20 +747,20 @@ const resources = {
       ticketSLAAlertHistoryMetricsKPIs: "Ticket SLA Alert History Metrics KPIs",
       helpCenter: "Help Center",
       helpCenterDescription:
-        "Find answers to your questions and learn how to make the most of Carpool.",
+        "Find answers to your questions and learn how to make the most of RideMate.",
       guides: "Guides",
       gettingStarted: "Getting Started",
       gettingStartedDesc:
-        "Learn how to create an account and start using Carpool.",
+        "Learn how to create an account and start using RideMate.",
       gettingStartedContent:
-        "To get started with Carpool, follow these simple steps:\n1. Create an account\n2. Complete your profile\n3. Add your payment method\n4. Start booking rides or offering rides",
+        "To get started with RideMate, follow these simple steps:\n1. Create an account\n2. Complete your profile\n3. Add your payment method\n4. Start booking rides or offering rides",
       bookingRides: "Booking Rides",
       bookingRidesDesc:
         "Everything you need to know about booking and managing your rides.",
       bookingRidesContent:
         "Booking a ride is easy:\n1. Search for available rides\n2. Select your preferred ride\n3. Confirm your booking\n4. Track your ride in real-time",
       driverGuide: "Driver's Guide",
-      driverGuideDesc: "Become a driver and start earning with Carpool.",
+      driverGuideDesc: "Become a driver and start earning with RideMate.",
       driverGuideContent:
         "To become a driver:\n1. Apply to be a driver\n2. Complete verification\n3. Set your schedule\n4. Start accepting ride requests",
       frequentlyAskedQuestions: "Frequently Asked Questions",
@@ -796,7 +796,7 @@ const resources = {
         contactUs: "Contact Us",
         howItWorks: "How does carpooling work?",
         howItWorksAnswer:
-          "Carpooling is a ride-sharing service where drivers can offer empty seats in their car to passengers heading in the same direction. Passengers can book these seats, share the cost of the journey, and enjoy a more sustainable way of traveling.",
+          "RideMateing is a ride-sharing service where drivers can offer empty seats in their car to passengers heading in the same direction. Passengers can book these seats, share the cost of the journey, and enjoy a more sustainable way of traveling.",
         payment: "How do payments work?",
         paymentAnswer:
           "Payments are processed securely through our platform. The fare is calculated based on the distance and split among passengers. You can pay using various methods including credit/debit cards and digital wallets.",
@@ -823,10 +823,10 @@ const resources = {
 
       termsAcceptance: "Acceptance of Terms",
       termsAcceptanceContent:
-        "By accessing and using the Carpool application, you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use our service.",
+        "By accessing and using the RideMate application, you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use our service.",
       termsUserEligibility: "User Eligibility",
       termsUserEligibilityContent:
-        "You must be at least 18 years old to use our service. By using Carpool, you represent and warrant that you are at least 18 years old and have the legal capacity to enter into these Terms.",
+        "You must be at least 18 years old to use our service. By using RideMate, you represent and warrant that you are at least 18 years old and have the legal capacity to enter into these Terms.",
       termsAccountRegistration: "Account Registration",
       termsAccountRegistrationContent:
         "To use certain features of our service, you must register for an account. You agree to provide accurate and complete information during registration and to keep your account information updated.",
@@ -844,10 +844,10 @@ const resources = {
         "Your use of our service is also governed by our Privacy Policy, which is incorporated into these Terms by reference. Please review our Privacy Policy to understand our practices.",
       termsIntellectualProperty: "Intellectual Property",
       termsIntellectualPropertyContent:
-        "All content, features, and functionality of our service are owned by Carpool and are protected by international copyright, trademark, and other intellectual property laws.",
+        "All content, features, and functionality of our service are owned by RideMate and are protected by international copyright, trademark, and other intellectual property laws.",
       termsLimitationOfLiability: "Limitation of Liability",
       termsLimitationOfLiabilityContent:
-        "To the maximum extent permitted by law, Carpool shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of our service.",
+        "To the maximum extent permitted by law, RideMate shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of our service.",
       termsTermination: "Termination",
       termsTerminationContent:
         "We reserve the right to terminate or suspend your account and access to our service at any time, without notice, for any reason, including violation of these Terms.",
@@ -856,7 +856,7 @@ const resources = {
         "We reserve the right to modify these Terms at any time. We will notify users of any material changes by posting the new Terms on our website and updating the effective date.",
       termsGoverningLaw: "Governing Law",
       termsGoverningLawContent:
-        "These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which Carpool operates, without regard to its conflict of law provisions.",
+        "These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which RideMate operates, without regard to its conflict of law provisions.",
       termsLastUpdated: "Last updated: June 1, 2025",
       termsContact:
         "If you have any questions about these Terms, please contact us at",

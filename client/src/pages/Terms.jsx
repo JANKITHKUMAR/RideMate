@@ -10,13 +10,13 @@ const Terms = () => {
       title: t("termsAcceptance") || "Acceptance of Terms",
       content:
         t("termsAcceptanceContent") ||
-        "By accessing and using the Carpool application, you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use our service.",
+        "By accessing and using the RideMate application, you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use our service.",
     },
     {
       title: t("termsUserEligibility") || "User Eligibility",
       content:
         t("termsUserEligibilityContent") ||
-        "You must be at least 18 years old to use our service. By using Carpool, you represent and warrant that you are at least 18 years old and have the legal capacity to enter into these Terms.",
+        "You must be at least 18 years old to use our service. By using RideMate, you represent and warrant that you are at least 18 years old and have the legal capacity to enter into these Terms.",
     },
     {
       title: t("termsAccountRegistration") || "Account Registration",
@@ -52,13 +52,13 @@ const Terms = () => {
       title: t("termsIntellectualProperty") || "Intellectual Property",
       content:
         t("termsIntellectualPropertyContent") ||
-        "All content, features, and functionality of our service are owned by Carpool and are protected by international copyright, trademark, and other intellectual property laws.",
+        "All content, features, and functionality of our service are owned by RideMate and are protected by international copyright, trademark, and other intellectual property laws.",
     },
     {
       title: t("termsLimitationOfLiability") || "Limitation of Liability",
       content:
         t("termsLimitationOfLiabilityContent") ||
-        "To the maximum extent permitted by law, Carpool shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of our service.",
+        "To the maximum extent permitted by law, RideMate shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of our service.",
     },
     {
       title: t("termsTermination") || "Termination",
@@ -76,7 +76,7 @@ const Terms = () => {
       title: t("termsGoverningLaw") || "Governing Law",
       content:
         t("termsGoverningLawContent") ||
-        "These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which Carpool operates, without regard to its conflict of law provisions.",
+        "These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which RideMate operates, without regard to its conflict of law provisions.",
     },
   ];
 
@@ -125,10 +125,10 @@ const Terms = () => {
           {t("termsContact") ||
             "If you have any questions about these Terms, please contact us at"}{" "}
           <a
-            href="mailto:legal@carpool.com"
+            href="mailto:legal@ridemate.com"
             className="text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300"
           >
-            legal@carpool.com
+            legal@ridemate.com
           </a>
         </p>
       </motion.div>

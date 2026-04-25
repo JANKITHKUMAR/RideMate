@@ -23,10 +23,10 @@ const HelpCenter = () => {
       title: t("gettingStarted") || "Getting Started",
       description:
         t("gettingStartedDesc") ||
-        "Learn how to create an account and start using Carpool.",
+        "Learn how to create an account and start using RideMate.",
       content:
         t("gettingStartedContent") ||
-        "To get started with Carpool, follow these simple steps:\n1. Create an account\n2. Complete your profile\n3. Add your payment method\n4. Start booking rides or offering rides",
+        "To get started with RideMate, follow these simple steps:\n1. Create an account\n2. Complete your profile\n3. Add your payment method\n4. Start booking rides or offering rides",
     },
     {
       icon: <FaCar className="text-3xl text-indigo-600 dark:text-indigo-400" />,
@@ -45,7 +45,7 @@ const HelpCenter = () => {
       title: t("driverGuide") || "Driver's Guide",
       description:
         t("driverGuideDesc") ||
-        "Become a driver and start earning with Carpool.",
+        "Become a driver and start earning with RideMate.",
       content:
         t("driverGuideContent") ||
         "To become a driver:\n1. Apply to be a driver\n2. Complete verification\n3. Set your schedule\n4. Start accepting ride requests",
@@ -92,7 +92,7 @@ const HelpCenter = () => {
         </h1>
         <p className="text-lg text-gray-600 dark:text-gray-300">
           {t("helpCenterDescription") ||
-            "Find answers to your questions and learn how to make the most of Carpool."}
+            "Find answers to your questions and learn how to make the most of RideMate."}
         </p>
       </motion.div>
 

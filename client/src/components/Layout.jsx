@@ -13,6 +13,8 @@ import {
   FaTimes,
   FaSun,
   FaMoon,
+  FaMapMarkedAlt,
+  FaRoute,
 } from "react-icons/fa";
 import { FaTh } from "react-icons/fa";
 import LanguageSwitcher from "./LanguageSwitcher";
@@ -77,10 +79,11 @@ const Layout = ({ children }) => {
               <div className="flex items-center">
                 <Link
                   to="/"
-                  className="text-2xl font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 transition-colors duration-200 flex items-center gap-2"
+                  className="text-2xl font-bold flex items-center gap-2 group"
                 >
-                  <span className="transform hover:scale-105 transition-transform duration-200">
-                    Carpool
+                  <FaMapMarkedAlt className="text-teal-500 text-3xl group-hover:scale-110 transition-transform duration-300" />
+                  <span className="bg-gradient-to-r from-indigo-600 to-teal-500 dark:from-indigo-400 dark:to-teal-400 bg-clip-text text-transparent transform group-hover:scale-105 transition-transform duration-200">
+                    RideMate
                   </span>
                 </Link>
               </div>
@@ -91,9 +94,9 @@ const Layout = ({ children }) => {
                     <Link
                       key={item.name}
                       to={item.href}
-                      className={`flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium transition-colors duration-200 ${
+                      className={`flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:-translate-y-1 ${
                         item.current
-                          ? "bg-indigo-100 dark:bg-indigo-900 text-indigo-700 dark:text-indigo-300"
+                          ? "bg-indigo-100 dark:bg-indigo-900 text-indigo-700 dark:text-indigo-300 shadow-sm"
                           : "text-gray-600 dark:text-gray-300 hover:bg-indigo-50 dark:hover:bg-indigo-900/50 hover:text-indigo-700 dark:hover:text-indigo-300"
                       }`}
                     >
@@ -218,9 +221,12 @@ const Layout = ({ children }) => {
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 text-sm text-gray-600 dark:text-gray-400">
               {/* Brand Info */}
               <div>
-                <h3 className="text-indigo-600 dark:text-indigo-400 font-bold text-lg mb-2">
-                  Carpool
-                </h3>
+                <Link to="/" className="flex items-center gap-2 mb-2 group">
+                  <FaRoute className="text-teal-500 text-2xl group-hover:scale-110 transition-transform duration-300" />
+                  <h3 className="bg-gradient-to-r from-indigo-600 to-teal-500 dark:from-indigo-400 dark:to-teal-400 bg-clip-text text-transparent font-bold text-xl">
+                    RideMate
+                  </h3>
+                </Link>
                 <p>
                   {t("footer.description") ||
                     "Connecting people. Saving the planet."}
@@ -352,9 +358,12 @@ const Layout = ({ children }) => {
             </div>
 
             {/* Bottom line */}
-            <div className="mt-8 border-t dark:border-gray-700 pt-4 text-center text-gray-500 dark:text-gray-400 text-xs">
-              © {new Date().getFullYear()} Carpool App.{" "}
-              {t("allRightsReserved") || "All rights reserved."}
+            <div className="mt-8 border-t dark:border-gray-700 pt-4 text-center text-gray-500 dark:text-gray-400 text-xs flex flex-col sm:flex-row justify-center items-center gap-2">
+              <span>
+                © {new Date().getFullYear()} RideMate App.{" "}
+                {t("allRightsReserved") || "All rights reserved."}
+              </span>
+              <FaCar className="text-teal-500 opacity-70" />
             </div>
           </div>
         </footer>

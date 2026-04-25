@@ -12,7 +12,7 @@ const FAQ = () => {
       question: t("faq.howItWorks") || "How does carpooling work?",
       answer:
         t("faq.howItWorksAnswer") ||
-        "Carpooling is a ride-sharing service where drivers can offer empty seats in their car to passengers heading in the same direction. Passengers can book these seats, share the cost of the journey, and enjoy a more sustainable way of traveling.",
+        "RideMateing is a ride-sharing service where drivers can offer empty seats in their car to passengers heading in the same direction. Passengers can book these seats, share the cost of the journey, and enjoy a more sustainable way of traveling.",
     },
     {
       question: t("faq.payment") || "How do payments work?",

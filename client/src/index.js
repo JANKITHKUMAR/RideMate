@@ -137,7 +137,7 @@ if (process.env.NODE_ENV === "development") {
     window.React = React;
   }
 
-  console.log("🚗 Carpool App initialized in development mode");
+  console.log("🚗 RideMate App initialized in development mode");
   console.log("📊 App Config:", appConfig);
 
   if (module.hot) {
@@ -162,7 +162,7 @@ if (process.env.NODE_ENV === "production") {
   console.debug = () => {};
   console.info = () => {};
 
-  console.info("🚗 Carpool App loaded successfully");
+  console.info("🚗 RideMate App loaded successfully");
 }
 
 export const cleanup = () => {

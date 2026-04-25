@@ -35,8 +35,8 @@ const Contact = () => {
         <FaEnvelope className="text-3xl text-indigo-600 dark:text-indigo-400" />
       ),
       title: t("email") || "Email",
-      content: "support@carpool.com",
-      link: "mailto:support@carpool.com",
+      content: "support@ridemate.com",
+      link: "mailto:support@ridemate.com",
     },
     {
       icon: (
@@ -51,7 +51,7 @@ const Contact = () => {
         <FaMapMarkerAlt className="text-3xl text-indigo-600 dark:text-indigo-400" />
       ),
       title: t("address") || "Address",
-      content: "123 Carpool Street, City, Country",
+      content: "123 RideMate Street, City, Country",
       link: "https://maps.google.com",
     },
     {
